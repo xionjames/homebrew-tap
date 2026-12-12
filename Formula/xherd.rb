@@ -1,7 +1,7 @@
 class Xherd < Formula
   desc "Run, watch and steer many coding agents, each in its own git worktree"
   homepage "https://github.com/xionjames/xherd"
-  version "0.7.0"
+  version "0.8.0"
   license "GPL-3.0-or-later"
 
   depends_on "git"
@@ -9,12 +9,12 @@ class Xherd < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/xionjames/xherd/releases/download/v0.7.0/xherd-0.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "01b47c9c46158fefd89d9feb6cdc8a34efc95b74e617dd5d7f1d3d9336fb8cc6"
+      url "https://github.com/xionjames/xherd/releases/download/v0.8.0/xherd-0.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "0ad7a5645e579968aed5f460418ce7ca268a43995e8c5ae6138009420d8be9cb"
     end
     on_intel do
-      url "https://github.com/xionjames/xherd/releases/download/v0.7.0/xherd-0.7.0-x86_64-apple-darwin.tar.gz"
-      sha256 "aa1bab390d18ab68b8853bb8ee3282b1330e4da38eaefbdf3692a9ba55158be7"
+      url "https://github.com/xionjames/xherd/releases/download/v0.8.0/xherd-0.8.0-x86_64-apple-darwin.tar.gz"
+      sha256 "18ab61f3b53ba0287c754e0cc5c3407326d3aa49eeb7ee0439f717b69f115ecc"
     end
   end
 
